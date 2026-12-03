@@ -32,16 +32,39 @@
 
   <section class="converge" aria-labelledby="conv-t">
     <h2 id="conv-t">Cada historia es distinta.<br>El primer paso es el mismo.</h2>
-    <div class="flow">
-      <svg viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
-        <path class="l1" d="M0 30 C 250 30, 300 150, 520 150" vector-effect="non-scaling-stroke"/>
-        <path class="l2" d="M0 110 C 250 110, 330 150, 520 150" vector-effect="non-scaling-stroke"/>
-        <path class="l3" d="M0 190 C 250 190, 330 150, 520 150" vector-effect="non-scaling-stroke"/>
-        <path class="l4" d="M0 270 C 250 270, 300 150, 520 150" vector-effect="non-scaling-stroke"/>
-        <path class="out" d="M640 150 L1000 150" vector-effect="non-scaling-stroke"/>
-      </svg>
-      <a class="pill" href="#contacto">Hablar con admisiones</a>
-    </div>
+    <svg class="tubes" viewBox="0 -70 1200 500" preserveAspectRatio="xMaxYMid slice" role="img" aria-label="Cuatro caminos que convergen en uno: hablar con admisiones">
+      <defs>
+        <linearGradient id="gA" x1="0" x2="1"><stop offset="0" stop-color="#5fd6cf"/><stop offset="1" stop-color="#e9d77a"/></linearGradient>
+        <linearGradient id="gB" x1="0" x2="1"><stop offset="0" stop-color="#7a86f2"/><stop offset="1" stop-color="#c9a0f2"/></linearGradient>
+        <linearGradient id="gC" x1="0" x2="1"><stop offset="0" stop-color="#c58cf0"/><stop offset=".5" stop-color="#f2a65a"/><stop offset="1" stop-color="#f2c15e"/></linearGradient>
+        <linearGradient id="gD" x1="0" x2="1"><stop offset="0" stop-color="#f06a4a"/><stop offset="1" stop-color="#f2a05a"/></linearGradient>
+        <linearGradient id="fade" x1="0" x2="1"><stop offset=".15" stop-color="#000"/><stop offset=".62" stop-color="#fff"/></linearGradient>
+        <mask id="sharp"><rect x="-100" y="-100" width="1400" height="600" fill="url(#fade)"/></mask>
+        <linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+        <filter id="blur" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+        <filter id="glow" x="-300%" y="-300%" width="700%" height="700%"><feGaussianBlur stdDeviation="9"/></filter>
+      </defs>
+      <g class="tube-set" fill="none" stroke-linecap="round" stroke-width="46">
+        <g filter="url(#blur)">
+          <path stroke="url(#gA)" d="M-80 60 C 180 -30 340 40 430 130 C 480 180 520 200 570 200"/>
+          <path stroke="url(#gB)" d="M-80 220 C 100 220 160 20 330 30 C 460 38 500 170 570 200"/>
+          <path stroke="url(#gC)" d="M-80 330 C 120 330 300 250 440 222 C 500 210 530 200 570 200"/>
+          <path stroke="url(#gD)" d="M-80 400 C 140 400 320 380 440 290 C 490 250 520 210 570 200"/>
+        </g>
+        <g mask="url(#sharp)">
+          <path stroke="url(#gA)" d="M-80 60 C 180 -30 340 40 430 130 C 480 180 520 200 570 200"/>
+          <path stroke="url(#gB)" d="M-80 220 C 100 220 160 20 330 30 C 460 38 500 170 570 200"/>
+          <path stroke="url(#gC)" d="M-80 330 C 120 330 300 250 440 222 C 500 210 530 200 570 200"/>
+          <path stroke="url(#gD)" d="M-80 400 C 140 400 320 380 440 290 C 490 250 520 210 570 200"/>
+        </g>
+      </g>
+      <rect x="470" y="168" width="270" height="64" rx="32" fill="#2a2d2c" stroke="#ffffff" stroke-opacity=".28"/>
+      <rect x="470" y="168" width="270" height="64" rx="32" fill="#ffffff" fill-opacity=".1"/>
+      <a href="#contacto"><text x="605" y="207" text-anchor="middle" class="pt">Hablar con admisiones</text></a>
+      <rect x="760" y="198" width="440" height="4" fill="url(#beam)" opacity=".8"/>
+      <circle cx="760" cy="200" r="16" fill="#fff" filter="url(#glow)"/>
+      <circle cx="760" cy="200" r="7" fill="#fff"/>
+    </svg>
   </section>
 
   <section id="tratamiento" class="split">
@@ -60,17 +83,10 @@
 
   <section id="admision" class="split">
     <h2>Cómo es la admisión</h2>
-    <div>
-      <div class="curve" aria-hidden="true">
-        <svg viewBox="0 0 1000 120" preserveAspectRatio="none"><path d="M0 70 C 62 70,62 90,125 90 S 312 20,375 20 S 562 90,625 90 S 812 20,875 20 S 960 20,1000 20" vector-effect="non-scaling-stroke"/></svg>
-        <b style="left:12.5%;top:75%"></b><b style="left:37.5%;top:17%"></b><b style="left:62.5%;top:75%"></b><b style="left:87.5%;top:17%"></b>
-      </div>
-      <ol class="steps">
-        <li><span>1</span><h3>Primer contacto</h3><p>Nos escribe o llama la persona o un familiar.</p></li>
-        <li><span>2</span><h3>Evaluación</h3><p>Un profesional valora cada caso.</p></li>
-        <li><span>3</span><h3>Plan y condiciones</h3><p>Plan, duración y coste por escrito.</p></li>
-        <li><span>4</span><h3>Ingreso e inicio</h3><p>Fecha de ingreso y primeros días.</p></li>
-      </ol>
+    <div class="proc">
+      <svg class="wave" viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0 230 C 70 290 90 292 125 290 C 230 288 270 90 375 90 C 480 90 520 292 625 290 C 730 288 770 90 875 90 C 940 90 970 120 1000 130" vector-effect="non-scaling-stroke"/></svg>
+      <b class="hex" style="left:12.5%;top:290px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6h14v9H9l-4 3z"/></svg></b><b class="hex" style="left:37.5%;top:90px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="5" width="12" height="15" rx="2"/><path d="M9 3h6v4H9zM9 12h6M9 16h4"/></svg></b><b class="hex" style="left:62.5%;top:290px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4M10 12h6M10 16h6"/></svg></b><b class="hex" style="left:87.5%;top:90px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20V4h10v16M15 12h5M18 9l3 3-3 3"/></svg></b>
+      <ol><li style="left:4.0%;top:80px"><span>1</span><h3>Primer contacto</h3><p>Nos escribe o llama la persona o un familiar.</p></li><li style="left:29.0%;top:175px"><span>2</span><h3>Evaluación</h3><p>Un profesional valora cada caso.</p></li><li style="left:54.0%;top:80px"><span>3</span><h3>Plan y condiciones</h3><p>Plan, duración y coste por escrito.</p></li><li style="left:79.0%;top:175px"><span>4</span><h3>Ingreso e inicio</h3><p>Fecha de ingreso y primeros días.</p></li></ol>
     </div>
   </section>
 
