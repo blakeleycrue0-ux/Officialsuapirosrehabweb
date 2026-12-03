@@ -68,3 +68,19 @@ input:focus,select:focus,textarea:focus,a:focus-visible,summary:focus-visible,.b
 }
 @media(max-width:520px){.steps{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* converging lines */
+main>section.converge{background:var(--ink);color:#f3f1ea;text-align:center;overflow:hidden}
+.converge h2{max-width:20ch;margin:0 auto}
+.flow{position:relative;height:300px;margin:48px calc(-1*clamp(24px,6vw,88px)) 0}
+.flow svg{position:absolute;inset:0;width:100%;height:100%}
+.flow path{fill:none;stroke-width:6;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0}
+.l1{stroke:#7a9a98}.l2{stroke:#b9cdca}.l3{stroke:#e6e2d6}.l4{stroke:#5d7d7b}
+.out{stroke:#f3f1ea;stroke-width:2!important}
+.pill{position:absolute;left:52%;top:150px;transform:translate(-50%,-50%);background:rgba(243,241,234,.16);border:1px solid rgba(243,241,234,.35);backdrop-filter:blur(6px);color:#fff;text-decoration:none;font-weight:600;padding:14px 26px;border-radius:999px;white-space:nowrap}
+.pill:hover{background:rgba(243,241,234,.28)}
+.pill:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.flow.js path{stroke-dasharray:1;stroke-dashoffset:1;pathLength:1;transition:stroke-dashoffset 1.4s cubic-bezier(.2,.7,.2,1)}
+.flow.js.in path{stroke-dashoffset:0}
+@media(max-width:860px){.flow{height:220px}.pill{top:110px;left:56%;padding:12px 18px;font-size:.9rem}}
+@media(prefers-reduced-motion:reduce){.flow.js path{transition:none;stroke-dashoffset:0}}
