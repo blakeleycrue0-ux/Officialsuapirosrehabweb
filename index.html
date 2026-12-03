@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suspiros Rehab · Centro de rehabilitación de alcohol y drogas</title>
+<meta name="description" content="Centro de rehabilitación para personas con adicción al alcohol y a otras drogas. Equipo clínico, proceso de admisión claro y atención confidencial.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#inicio">Suspiros Rehab</a>
+  <nav aria-label="Principal">
+    <a href="#tratamiento">Tratamiento</a>
+    <a href="#admision">Admisión</a>
+    <a href="#equipo">Equipo</a>
+    <a href="#preguntas">Preguntas</a>
+    <a class="btn small" href="#contacto">Contactar</a>
+  </nav>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <p class="eyebrow">Rehabilitación de alcohol y drogas</p>
+    <h1>Tratamiento de adicciones, con un proceso claro desde la primera llamada.</h1>
+    <p class="lead">Evaluamos cada caso, explicamos el plan y acompañamos a la persona y a su familia durante todo el tratamiento. Toda consulta es confidencial.</p>
+    <div class="actions">
+      <a class="btn" href="#contacto">Solicitar una evaluación</a>
+      <a class="link" href="#admision">Cómo es la admisión</a>
+    </div>
+  </section>
+
+  <section id="tratamiento" class="split">
+    <h2>Qué tratamos</h2>
+    <div>
+      <ul class="rows">
+        <li><strong>Alcohol</strong><span>Desintoxicación supervisada y tratamiento posterior.</span></li>
+        <li><strong>Drogas</strong><span>Cocaína, cannabis, opioides, benzodiacepinas y otras sustancias.</span></li>
+        <li><strong>Patología dual</strong><span>Adicción junto con ansiedad, depresión u otros trastornos.</span></li>
+        <li><strong>Familias</strong><span>Orientación y sesiones para quienes conviven con la persona.</span></li>
+      </ul>
+      <p class="note">[PENDIENTE: confirmar con el centro los servicios exactos que se ofrecerán.]</p>
+    </div>
+  </section>
+
+  <section id="admision" class="split">
+    <h2>Cómo es la admisión</h2>
+    <ol class="steps">
+      <li><span>01</span><div><h3>Primer contacto</h3><p>Nos escribe o llama la persona o un familiar. Respondemos y resolvemos dudas sin compromiso.</p></div></li>
+      <li><span>02</span><div><h3>Evaluación</h3><p>Un profesional revisa la situación, el consumo y el estado de salud para valorar qué tratamiento corresponde.</p></div></li>
+      <li><span>03</span><div><h3>Plan y condiciones</h3><p>Presentamos el plan de tratamiento, su duración y el coste por escrito antes de que se decida nada.</p></div></li>
+      <li><span>04</span><div><h3>Ingreso e inicio</h3><p>Se coordina la fecha de ingreso y se explica qué llevar y cómo funcionan los primeros días.</p></div></li>
+    </ol>
+  </section>
+
+  <section id="equipo" class="split">
+    <h2>Equipo clínico</h2>
+    <div>
+      <p>El tratamiento lo dirige un equipo sanitario con titulación y experiencia en adicciones.</p>
+      <p class="note">[PENDIENTE: nombres, titulaciones y número de colegiado del equipo, y licencia/autorización sanitaria del centro, una vez concedidas.]</p>
+    </div>
+  </section>
+
+  <section id="preguntas" class="split">
+    <h2>Preguntas frecuentes</h2>
+    <div class="faq">
+      <details><summary>¿La consulta es confidencial?</summary><p>Sí. Lo que nos cuenta no se comparte con terceros sin su consentimiento.</p></details>
+      <details><summary>¿Puede contactar un familiar en nombre de la persona?</summary><p>Sí. Podemos orientar a la familia, aunque el ingreso requiere el consentimiento de la persona.</p></details>
+      <details><summary>¿Cuánto cuesta el tratamiento?</summary><p>Depende del plan. Se informa por escrito tras la evaluación. [PENDIENTE: tarifas.]</p></details>
+      <details><summary>¿Cuánto dura?</summary><p>Se determina en la evaluación según cada caso. [PENDIENTE: programas y duraciones.]</p></details>
+    </div>
+  </section>
+
+  <section id="contacto" class="contact">
+    <div>
+      <h2>Contacte con admisiones</h2>
+      <p>Cuéntenos brevemente la situación. Le responderemos lo antes posible.</p>
+      <p class="note">[PENDIENTE: teléfono, email, dirección y horario.]</p>
+    </div>
+    <!-- Configurar action con el servicio de formularios elegido (p. ej. Formspree) -->
+    <form id="form" action="#" method="post">
+      <label>Nombre<input name="nombre" required autocomplete="name"></label>
+      <label>Teléfono<input name="telefono" type="tel" required autocomplete="tel"></label>
+      <label>Email<input name="email" type="email" autocomplete="email"></label>
+      <label>Contacta como
+        <select name="rol"><option>La propia persona</option><option>Un familiar</option><option>Otro</option></select>
+      </label>
+      <label>Mensaje<textarea name="mensaje" rows="4"></textarea></label>
+      <label class="check"><input type="checkbox" required> Acepto la <a href="#">política de privacidad</a>.</label>
+      <button class="btn" type="submit">Enviar consulta</button>
+      <p id="status" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>© Suspiros Rehab</span>
+  <span>Si hay una emergencia médica, llame al 112.</span>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
