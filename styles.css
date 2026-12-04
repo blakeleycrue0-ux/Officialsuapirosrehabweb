@@ -50,8 +50,8 @@ input:focus,select:focus,textarea:focus,a:focus-visible,summary:focus-visible,.b
 
 
 /* process: wave */
-#admision{grid-template-columns:1fr}
-#admision h2{text-align:center;margin-bottom:12px}
+#admission{grid-template-columns:1fr}
+#admission h2{text-align:center;margin-bottom:12px}
 .proc{position:relative;height:420px}
 .wave{position:absolute;inset:0;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 18px 14px rgba(31,70,90,.18))}
 .wave path{fill:none;stroke:#2f5f73;stroke-width:3}
@@ -122,3 +122,19 @@ main>section.converge{background:#050606;color:#f3f1ea;text-align:center;overflo
 .quiet h2{font-size:1.05rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
 .quiet>div{border-left:1px solid var(--ink);padding-left:clamp(20px,4vw,56px)}
 .quiet>div p:not(.note){font-family:Georgia,"Times New Roman",serif;font-size:1.15rem;max-width:36ch}
+/* language link */
+.lang{font-size:.8rem;font-weight:600;letter-spacing:.06em;text-decoration:none;color:var(--muted);padding:6px 10px;border-radius:999px;border:1px solid var(--line)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.top{max-width:820px}
+/* programmes: big numerals cut by a thin line */
+.programmes h2{margin-bottom:clamp(24px,4vw,48px)}
+.prog{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,3vw,48px)}
+.pitem{display:flex;align-items:center}
+.pitem .n{font-size:clamp(5.5rem,13vw,11rem);font-weight:300;line-height:.85;letter-spacing:-.04em;padding-right:clamp(12px,2vw,24px);border-right:1.5px solid var(--ink);align-self:stretch;display:flex;align-items:center}
+.pitem>div{padding-left:clamp(12px,2vw,24px)}
+.pitem h3{font-size:.9rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;margin-bottom:8px}
+.pitem p{margin:0;font-family:Georgia,"Times New Roman",serif;color:var(--muted);font-size:1rem;max-width:14ch}
+.prog-note{margin:clamp(24px,4vw,48px) 0 0;color:var(--muted);font-family:Georgia,"Times New Roman",serif;font-size:1.1rem}
+@media(max-width:860px){.prog{grid-template-columns:1fr}.pitem .n{font-size:5rem}}
+.check span{font-size:.9rem}
+.foot a{color:var(--muted)}
